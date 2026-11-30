@@ -1,5 +1,7 @@
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
+<p align="center"><img src="assets/sayrus-banner.webp" alt="Sayrus — Connecting the dots of tomorrow" width="100%"></p>
+
 # Sayrus — Agentischer Workspace
 
 Ein **Multi-Agenten-Betriebssystem für Claude Code**: 64 echte Agenten, 13 Abteilungen, klare Delegationsregeln und eine verpflichtende Qualitätskontrollkette. Es wurde gebaut, um **Sayrus** zu steuern, ein Startup-Projekt in der Frühphase – von der Recherche über die Validierung bis zu Produkt und Go-to-Market.
@@ -42,6 +44,12 @@ In `Agent Workspace/` sind die Ordner **ohne** Unterstrich die 13 **Abteilungen*
 ## Status
 
 In der gesamten Frühphase des Projekts genutzt. Diese öffentliche Kopie ist eine bereinigte Vorlage: Sie enthält keine echten Daten, Interviews, Finanzzahlen oder persönlichen Informationen.
+
+## Mitmachen
+
+Interesse am Projekt oder Fragen? Melde dich gern über meine Kanäle: [LinkedIn](https://www.linkedin.com/in/matteo-bernabei) · [GitHub](https://github.com/MatteoBernabei).
+
+Du möchtest das Projekt unterstützen oder auf die Warteliste? Hier kannst du an der Umfrage teilnehmen oder dich auf die Warteliste eintragen: **[https://linktr.ee/sayrus](https://linktr.ee/sayrus)**.
 
 ## Lizenz
 
